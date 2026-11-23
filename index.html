@@ -270,11 +270,24 @@
   }
   @media (min-width:961px){ .sticky{display:none!important} }
   /* Большие мониторы: страница масштабируется целиком, чтобы не было узкого столбика посередине */
-  @media (min-width:1700px){ html{zoom:1.2} .cover{height:min(calc(100vh / 1.2 - 64px),900px)} }
-  @media (min-width:2100px){ html{zoom:1.45} .cover{height:min(calc(100vh / 1.45 - 64px),900px)} }
-  @media (min-width:2600px){ html{zoom:1.8} .cover{height:min(calc(100vh / 1.8 - 64px),900px)} }
-  @media (min-width:3200px){ html{zoom:2.2} .cover{height:min(calc(100vh / 2.2 - 64px),900px)} }
+  html.fit .cover{height:min(calc(100vh / var(--z) - 64px),900px)}
 </style>
+<script>
+  /* Широкие экраны: страница увеличивается пропорционально ширине, как на ноутбуке */
+  (function(){
+    var BASE=1380, root=document.documentElement;
+    function fit(){
+      var w=window.innerWidth;
+      if(w>BASE+80){
+        var z=Math.min(w/BASE,3);
+        root.style.zoom=z; root.style.setProperty('--z',z); root.classList.add('fit');
+      }else{
+        root.style.zoom=''; root.style.removeProperty('--z'); root.classList.remove('fit');
+      }
+    }
+    fit(); window.addEventListener('resize',fit);
+  })();
+</script>
 </head>
 <body>
 
