@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Закрытый клуб стилиста Tonia Jensen</title>
-<meta name="description" content="Стилист в вашем телефоне. Закрытый клуб в Telegram для женщин 45+: тема месяца, готовые образы со ссылками на магазины и разбор ваших образов. Набор с 28-го по 3-е число.">
+<meta name="description" content="Мода из своего шкафа. Закрытый клуб стилиста Тони Дженсен в Telegram для женщин 39+: образы из ваших вещей по формуле контраста, разбор ваших фото каждую неделю и встреча в Zoom раз в месяц. Набор с 28-го по 3-е число.">
 <meta property="og:title" content="Закрытый клуб стилиста Tonia Jensen">
-<meta property="og:description" content="Одеваться современно после 45 и больше не покупать вещи, которые висят с биркой.">
+<meta property="og:description" content="Одеваться современно и больше не покупать вещи, которые висят с биркой.">
 <meta property="og:image" content="https://toniajensen.com/img/og.jpg">
 <meta property="og:url" content="https://toniajensen.com/">
 <meta property="og:type" content="website">
@@ -269,6 +269,90 @@
     .nav .btn{width:auto}
   }
   @media (min-width:961px){ .sticky{display:none!important} }
+
+  /* 30.11: взгляд со стороны */
+  .seen .cards{grid-template-columns:repeat(3,1fr)}
+  .seen .card .n{margin-bottom:22px}
+
+  /* 30.11: метод */
+  .method{background:var(--paper)}
+  .method .sub{font:400 clamp(21px,2vw,26px)/1.4 var(--serif);color:var(--wine);max-width:760px;margin:6px 0 34px}
+  .formula{display:flex;flex-wrap:wrap;align-items:center;gap:14px 22px;background:var(--ink);color:var(--paper);padding:30px 34px;font:400 clamp(20px,2.2vw,30px)/1.25 var(--serif)}
+  .formula i{font:300 clamp(30px,3vw,44px)/1 "Cormorant Garamond",serif;color:#D8B4AC;font-style:normal}
+  .formula .res{color:#F1DCD7}
+  .pairs{display:grid;grid-template-columns:1fr 1fr 1.1fr;gap:20px;margin:22px 0 40px;align-items:stretch}
+  .pair{border:1px solid var(--line);padding:26px 26px 22px;display:flex;flex-direction:column;justify-content:space-between;gap:18px;background:var(--ivory)}
+  .pair b{font:400 22px/1.3 var(--serif);font-weight:400}
+  .pair b span{color:var(--wine)}
+  .pair .label{font-size:11px}
+  .pair-img{padding:0;overflow:hidden;position:relative;min-height:260px}
+  .pair-img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 30%}
+  .pair-img .cap{position:absolute;left:0;right:0;bottom:0;padding:16px 20px;background:linear-gradient(0deg,rgba(21,18,16,.75),rgba(21,18,16,0));color:#fff;font:400 18px/1.3 var(--serif)}
+  .contrast-note{font-size:19px;max-width:760px}
+  .steps{border-top:1px solid var(--ink);margin-top:34px}
+  .step{display:grid;grid-template-columns:90px 1fr 1.25fr;gap:24px;padding:24px 0;border-bottom:1px solid var(--line);align-items:baseline}
+  .step .k{font:400 44px/1 var(--serif);color:var(--wine)}
+  .step .q{font:400 22px/1.3 var(--serif)}
+  .step .q span{display:block;font:400 16px/1.4 var(--sans);color:var(--muted);margin-top:6px}
+  .step.hl{background:var(--wine-soft);margin:0 -20px;padding-left:20px;padding-right:20px}
+  .step p{margin:0;color:var(--muted)}
+  .gold{margin-top:44px;font:400 clamp(28px,3.4vw,44px)/1.15 var(--serif)}
+  .gold em{color:var(--wine);font-style:normal}
+
+  /* 30.11: метод в деле */
+  .cases-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:44px}
+  .case{background:var(--paper);display:flex;flex-direction:column}
+  .case .shot{aspect-ratio:4/5;overflow:hidden}
+  .case .shot img{width:100%;height:100%;object-fit:cover}
+  .case .shot.ph{height:auto}
+  .case .shot{background:var(--sand)}
+  .case .shot.duo{display:grid;grid-template-columns:1fr 1fr;gap:2px}
+  .case .shot.duo img{object-position:50% 30%}
+  .case .body{padding:24px 24px 26px;display:flex;flex-direction:column;gap:12px}
+  .case .ask{font:400 21px/1.3 var(--serif)}
+  .case .ans{font:400 italic 21px/1.35 "Cormorant Garamond",Georgia,serif;color:var(--wine)}
+  .case p{font-size:15px;color:var(--muted);margin:0}
+  .small{font-size:14px;color:var(--muted);margin-top:26px}
+
+  /* 30.11: видео в блоке автора */
+  .video-slot{margin-top:30px;aspect-ratio:16/9;max-width:520px}
+
+  /* 30.11: полоса «хороша» */
+  .pretty{background:var(--wine);color:var(--paper);text-align:center;padding:110px 0}
+  .pretty h2{max-width:900px;margin:0 auto .5em}
+  .pretty p{color:#F1E3E0;font-size:19px;max-width:640px;margin:0 auto}
+  .pretty p b{font:400 italic clamp(26px,2.6vw,34px)/1.4 "Cormorant Garamond",Georgia,serif;color:#F1DCD7;display:block;margin-top:14px}
+
+  /* 30.11: личная работа */
+  .personal-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start;margin-top:40px}
+  .offer-card{background:var(--ink);color:var(--paper);padding:40px 38px}
+  .offer-card .label{color:#D8B4AC}
+  .offer-card h3{font-size:30px;margin:14px 0 18px}
+  .offer-card ul{list-style:none;padding:0;margin:0 0 26px;border-top:1px solid rgba(251,248,244,.2)}
+  .offer-card li{padding:13px 0;border-bottom:1px solid rgba(251,248,244,.2);color:#E8E1DA;font-size:16px}
+  .offer-card .sum{font:400 52px/1 var(--serif);margin:6px 0 6px}
+  .offer-card .seats{color:#CFC6BE;font-size:15px;margin-bottom:26px}
+  .offer-card .btn{background:var(--paper);color:var(--ink)}
+  .offer-card .btn:hover{background:var(--sand)}
+  .offer-card .btn-note{color:#B9AFA7}
+  .onsite{border-left:2px solid var(--wine);padding:4px 0 4px 20px;margin:26px 0 30px}
+  .consults{display:grid;gap:16px}
+  .consult{border:1px solid var(--line);padding:24px 26px;background:var(--paper)}
+  .consult h3{font-size:22px;margin-bottom:8px}
+  .consult p{font-size:15px;color:var(--muted);margin:0 0 12px}
+  .consult .sum{font:400 30px/1 var(--serif)}
+  .consult .sum span{font:400 15px var(--sans);color:var(--muted);margin-left:8px}
+  .to-club{margin-top:36px;font:400 clamp(21px,2vw,26px)/1.4 var(--serif)}
+
+  @media (max-width:960px){
+    .seen .cards,.pairs,.cases-grid,.personal-grid{grid-template-columns:1fr}
+    .step{grid-template-columns:56px 1fr;gap:6px 16px}
+    .step p{grid-column:2}
+    .step .k{font-size:34px}
+    .step.hl{margin:0 -16px;padding-left:16px;padding-right:16px}
+    .pretty{padding:80px 0}
+    .offer-card{padding:30px 24px}
+  }
   /* Большие мониторы: страница масштабируется целиком, чтобы не было узкого столбика посередине */
   html.fit .cover{height:min(calc(100vh / var(--z) - 64px),900px)}
 </style>
@@ -295,9 +379,10 @@
   <div class="wrap">
     <a class="logo" href="#top">Tonia Jensen</a>
     <ul>
+      <li><a href="#method">Метод</a></li>
       <li><a href="#club">Клуб</a></li>
-      <li><a href="#month">Как устроен</a></li>
       <li><a href="#reviews">Отзывы</a></li>
+      <li><a href="#personal">Личная работа</a></li>
       <li><a href="#price">Тарифы</a></li>
       <li><a href="#faq">Вопросы</a></li>
     </ul>
@@ -314,121 +399,110 @@
   </div>
   <div class="cover-shade"></div>
   <div class="cover-text">
-    <div class="label">Закрытый клуб стилиста в Telegram</div>
+    <div class="label">Клуб стилиста Тони Дженсен в Telegram · для женщин 39+</div>
     <div class="cover-title" aria-hidden="true">Tonia Jensen<em>style club</em></div>
-    <h1>Одеваться современно после&nbsp;45 и&nbsp;не&nbsp;покупать лишнего</h1>
+    <h1>Одеваться современно и&nbsp;не&nbsp;покупать лишнего</h1>
     <a class="btn js-cta" data-goal="cta_hero" href="https://t.me/ToniaJensenStyle_Bot?start=site">Вступить в клуб</a>
     <div class="btn-note js-window-note">&nbsp;</div>
   </div>
   <div class="cover-proof">
-    <div><b>≈500 000</b>подписчиков на YouTube</div>
+    <div><b>450 000</b>подписчиков на YouTube</div>
     <div><b>10+ лет</b>в профессии</div>
     <div><b>со всего мира</b>участницы клуба</div>
   </div>
 </header>
 
 <div class="ticker" aria-hidden="true"><div class="track">
-  <span>Капсула месяца</span><span>Тема месяца</span><span>Образы со ссылками</span><span>Разбор ваших образов</span><span>Обзоры брендов</span><span>Уроки стиля</span><span>Сообщество</span>
-  <span>Капсула месяца</span><span>Тема месяца</span><span>Образы со ссылками</span><span>Разбор ваших образов</span><span>Обзоры брендов</span><span>Уроки стиля</span><span>Сообщество</span>
+  <span>Мода из своего шкафа</span><span>Формула контраста</span><span>Образы со ссылками</span><span>Разбор ваших образов</span><span>Капсула месяца</span><span>Встреча в Zoom</span><span>Сообщество</span>
+  <span>Мода из своего шкафа</span><span>Формула контраста</span><span>Образы со ссылками</span><span>Разбор ваших образов</span><span>Капсула месяца</span><span>Встреча в Zoom</span><span>Сообщество</span>
 </div></div>
 
-<!-- 1б. Что такое клуб -->
-<section class="intro">
-  <div class="wrap intro-grid">
-    <div>
-      <div class="idx" data-n="01"><span class="label">Что такое клуб</span></div>
-      <h2>Стилист в вашем телефоне</h2>
-      <p class="lead">Каждый месяц новая тема, готовые образы со ссылками на магазины и разбор ваших образов. Открываете Telegram и знаете, что надеть и что купить в этом месяце.</p>
-      <a class="btn js-cta" data-goal="cta_intro" href="https://t.me/ToniaJensenStyle_Bot?start=site">Вступить в клуб</a>
-    </div>
-    <div class="looks">
-      <figure class="look look-a"><img src="img/look-1.jpg" alt="Образ из клуба: кардиган, кружево, кожаная юбка, сапоги" loading="lazy"><figcaption>#образдня</figcaption></figure>
-      <figure class="look look-b"><img src="img/capsule.jpg" alt="Капсула из клуба: дублёнка, кардиган, рубашка, вельветовые брюки, ботинки" loading="lazy"><figcaption>#капсула</figcaption></figure>
-    </div>
-  </div>
-</section>
-
-<!-- 2. Узнавание -->
-<section id="club">
+<!-- 2. Взгляд со стороны -->
+<section class="seen">
   <div class="wrap">
-    <div class="idx" data-n="02"><span class="label">Узнавание</span></div>
-    <h2>Три сцены, которые знакомы многим из нас</h2>
-    <div class="scene-list">
-      <div class="scene"><div class="t">Утро</div><p>Шкаф полный, а на работу снова идут те же брюки и тот же джемпер, потому что с ними хотя бы всё понятно.</p></div>
-      <div class="scene"><div class="t">Вечер</div><p>Двадцать вкладок магазинов, в корзине пять вещей, и непонятно, с чем из своего гардероба их носить.</p></div>
-      <div class="scene"><div class="t">Через месяц</div><p>Блузка, купленная после видео про тренды, висит с биркой. На модели она смотрелась совсем иначе.</p></div>
+    <div class="idx" data-n="01"><span class="label">Почему видео мало</span></div>
+    <h2>Вы посмотрели сотни разборов. Ни один из&nbsp;них не&nbsp;видел вас</h2>
+    <p class="lead">На YouTube я разбираю тренды сразу для всех. А у вас свой рост, своя зима и своя юбка, которая третий год висит в шкафу.</p>
+    <div class="cards">
+      <div class="card"><div class="n">Знания есть</div><p>Вы смотрите видео и знаете, что носят в этом сезоне.</p></div>
+      <div class="card"><div class="n">Взгляда со стороны нет</div><p>В зеркале трудно увидеть, что именно «не то».</p></div>
+      <div class="card"><div class="n">Подтверждения нет</div><p>И хорошая вещь висит с биркой, потому что некому сказать: «Да, это ваше».</p></div>
     </div>
-    <p class="bridge">Тренды сегодня можно посмотреть где угодно. А вот что из них пойдёт именно вам, видно только со стороны.</p>
+    <p class="bridge">Поэтому в клубе мы начинаем с ваших вещей. И смотрим на них по одной формуле.</p>
   </div>
 </section>
 
-<!-- 3. Почему видео не хватает -->
-<section class="why">
-  <div class="wrap two">
-    <div>
-      <div class="idx" data-n="03"><span class="label">Зачем клуб</span></div>
-      <h2>Соцсети дают идею. Ответ на ваш вопрос даёт клуб</h2>
-      <p>В соцсетях я показываю, что носят в этом сезоне. Дальше у каждой женщины свои вопросы: пойдёт ли это мне с моим ростом, с чем носить юбку, которая уже висит в шкафу, где найти похожий жакет в Германии или в Москве.</p>
-      <p>В клубе на эти вопросы отвечают лично вам. Вы присылаете фото образа или вещи и получаете подробный разбор: что оставить, что заменить и что докупить, если это действительно нужно.</p>
-    </div>
-    <blockquote class="quote">Я не могла понять, что не так, а вы как раз это и объяснили. Как всегда, на&nbsp;100%<cite>Татьяна, участница клуба</cite></blockquote>
-  </div>
-</section>
-
-<!-- 4. Автор -->
-<section>
-  <div class="wrap author-grid">
-    <div class="author-img"><img class="pic" src="img/author.jpg" alt="Тоня Дженсен, стилист, в белой рубашке" width="1200" height="1500" loading="lazy"></div>
-    <div>
-      <div class="idx" data-n="04"><span class="label">Автор клуба</span></div>
-      <h2>Меня зовут Тоня, я&nbsp;стилист больше 10&nbsp;лет</h2>
-      <p>Мой канал Blogonheels смотрят почти 500 тысяч человек, почти все они женщины, и многие со мной уже не первый год. Больше двух третей зрительниц старше 45 лет. Поэтому я разбираю тренды так, чтобы их можно было носить в обычной жизни: на работу, в город, в поездку, со своей фигурой и в своём возрасте.</p>
-      <p>Клуб появился для тех, кому мало просто посмотреть видео и хочется собрать гардероб под себя. На ваши вопросы отвечаем я и стилист клуба Женя: она ведёт рубрику «Вопрос — ответ» и разбирает ваши образы. Подборки собираем из магазинов, где вы действительно покупаете.</p>
-      <div class="facts">
-        <div class="fact"><b>≈500k</b><span>на YouTube</span></div>
-        <div class="fact"><b>2/3</b><span>зрительниц 45+</span></div>
-        <div class="fact"><b>10+</b><span>лет в профессии</span></div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- 5. Месяц в клубе -->
-<section class="month" id="month">
+<!-- 3. Метод -->
+<section class="method" id="method">
   <div class="wrap">
-    <div class="idx" data-n="05"><span class="label">Как устроен месяц</span></div>
-    <h2>Месяц в клубе</h2>
+    <div class="idx" data-n="02"><span class="label">Мой метод</span></div>
+    <h2>Мода из своего шкафа</h2>
+    <p class="sub">Современный образ уже висит в вашем шкафу. Чтобы он заиграл, ему нужна одна вещь из другого мира.</p>
+    <div class="formula"><span>Ваша вещь</span><i>+</i><span>вещь из другого мира</span><i>=</i><span class="res">образ этого сезона</span></div>
+    <div class="pairs">
+      <div class="pair"><div class="label">Пример</div><b>Шёлковая юбка <span>+</span> грубая кожаная куртка</b></div>
+      <div class="pair"><div class="label">Пример</div><b>Пайетки <span>+</span> серый кардиган</b></div>
+      <figure class="pair pair-img"><img src="img/look-1.jpg" alt="Образ из клуба: кружево, кардиган, кожаная юбка и сапоги" loading="lazy"><figcaption class="cap">Кружево + кожаная юбка</figcaption></figure>
+    </div>
+    <p class="contrast-note">Это формула контраста. Нежное встречается с грубым, нарядное с домашним, и образ сразу выглядит так, будто его собрали в этом сезоне. Каждый образ я проверяю пятью вопросами. Их можно задать себе прямо перед зеркалом, за пять минут до выхода.</p>
+    <div class="steps">
+      <div class="step"><div class="k">1</div><div class="q">Шкаф<span>Что из этого у меня уже есть?</span></div><p>Начинаем с ваших вещей, а в магазин идём в последнюю очередь.</p></div>
+      <div class="step"><div class="k">2</div><div class="q">Герой<span>Кто здесь главный?</span></div><p>В образе одна вещь звучит громче остальных, и все остальные ей помогают.</p></div>
+      <div class="step hl"><div class="k">3</div><div class="q">Контраст<span>Где здесь вещь из другого мира?</span></div><p>Женственная юбка и кожаная куртка, шёлк и толстая шерсть. Так образ становится современным.</p></div>
+      <div class="step"><div class="k">4</div><div class="q">Линия<span>Где заканчивается каждая вещь?</span></div><p>Край жакета, подол юбки и голенище сапог рисуют на вас линии. Сдвиньте одну, и силуэт меняется на глазах.</p></div>
+      <div class="step"><div class="k">5</div><div class="q">Жизнь<span>Выдержит ли это погоду и мой день?</span></div><p>Образ должен дожить до вечера: в метро, в офисе и в настоящую зиму.</p></div>
+    </div>
+    <p class="gold">Покупать меньше. <em>Носить больше.</em></p>
+  </div>
+</section>
+
+<!-- 4. Метод в деле. Фото от Жени 30.11, лица обрезаны -->
+<section id="cases">
+  <div class="wrap">
+    <div class="idx" data-n="03"><span class="label">Метод в деле</span></div>
+    <h2>Три вопроса участниц и&nbsp;что им ответили</h2>
+    <p class="lead">Настоящие разборы из чата клуба. Отвечает стилист клуба Женя.</p>
+    <div class="cases-grid">
+      <article class="case">
+        <div class="shot"><img src="img/case-boots.jpg" alt="Ботфорты на шпильке, которые участница прислала на разбор" loading="lazy"></div>
+        <div class="body"><div class="ask">«Можно ли мне ботфорты?»</div><div class="ans">«Конечно, можно! И возраст здесь совершенно ни при чём»</div><p>Дальше три сочетания с её собственным длинным чёрным жакетом.</p></div>
+      </article>
+      <article class="case">
+        <div class="shot duo"><img src="img/case-red.jpg" alt="Красная юбка А-силуэта на шпильках" loading="lazy"><img src="img/case-black.jpg" alt="Чёрная юбка А-силуэта с белой блузкой" loading="lazy"></div>
+        <div class="body"><div class="ask">Две юбки на тонком каблуке</div><div class="ans">«Всё гармонично, но просто можно помоднее»</div><p>Вместо каблука балетки, а сверху серый объёмный джемпер или бомбер. Та самая вещь из другого мира.</p></div>
+      </article>
+      <article class="case">
+        <div class="shot"><img src="img/case-suit.jpg" alt="Розовый брючный костюм с рубашкой" loading="lazy" style="object-position:50% 20%"></div>
+        <div class="body"><div class="ask">«Как будто чего-то не хватает»</div><div class="ans">«Я бы ничего не меняла в самом костюме»</div><p>Выправить воротник на пиджак и добавить акцент у лица.</p></div>
+      </article>
+    </div>
+    <p class="small">Внутри клуба такие разборы выходят каждую неделю.</p>
+  </div>
+</section>
+
+<!-- 5. Что внутри (бывшие «Месяц в клубе» + «Что внутри») -->
+<section class="why" id="club">
+  <div class="wrap">
+    <div class="idx" data-n="04"><span class="label">Что внутри</span></div>
+    <h2>Всё, что нужно для гардероба, в&nbsp;одном канале</h2>
     <p class="lead">Весь месяц участницы проходят вместе, поэтому набор открыт только несколько дней.</p>
-    <div class="weeks">
-      <div class="week"><div class="k">01</div><h3>Темы месяца</h3><p>В течение месяца разбираем несколько тем: самое актуальное в сезоне и как применить это в своём гардеробе.</p></div>
-      <div class="week"><div class="k">02</div><h3>Капсула и образы дня</h3><p>Капсула месяца и готовые сочетания вещей со ссылками на российские и зарубежные магазины в разных ценах. Нажали, посмотрели, решили.</p></div>
-      <div class="week"><div class="k">03</div><h3>«Вопрос — ответ» каждую неделю</h3><p>Присылаете фото своего образа или вещи и получаете подробный разбор с вариантами, как это носить.</p></div>
-      <div class="week"><div class="k">04</div><h3>Обзоры брендов</h3><p>Что стоит брать в этом сезоне в масс-маркете и у российских марок, где база с изюминкой, а где лучше пройти мимо.</p></div>
-    </div>
-  </div>
-</section>
-
-<!-- 6. Что внутри -->
-<section>
-  <div class="wrap">
-    <div class="idx" data-n="06"><span class="label">Что внутри</span></div>
-    <h2>Всё, что нужно для гардероба, в одном канале</h2>
     <div class="cards">
       <div class="card"><div class="n">01</div><h3>Подборки вещей</h3><p>Я уже нашла и отобрала, вам остаётся выбрать. Ссылки на российские и зарубежные магазины в разных ценах.</p></div>
       <div class="card"><div class="n">02</div><h3>Разбор ваших образов</h3><p>Каждую неделю отвечаем на вопросы участниц: присылаете фото и получаете конкретный совет.</p></div>
       <div class="card"><div class="n">03</div><h3>Уроки</h3><p>Типы фигуры, визуальная коррекция, пропорции, сочетание длин. Понятно и с примерами, уроки остаются в клубе.</p></div>
       <div class="card"><div class="n">04</div><h3>Капсула месяца</h3><p>Каждый месяц готовая капсула: вещи, которые сочетаются между собой, и образы из них. Со ссылками, чтобы собрать её себе.</p></div>
-      <div class="card"><div class="n">05</div><h3>Обзоры брендов</h3><p>Разбираем ассортимент и находим достойные вещи в разных ценах.</p></div>
+      <div class="card"><div class="n">05</div><h3>Обзоры брендов</h3><p>Что стоит брать в этом сезоне в масс-маркете и у российских марок, а где лучше пройти мимо.</p></div>
       <div class="card"><div class="n">06</div><h3>Сообщество</h3><p>Женщины из разных стран, которые любят моду, делятся находками и поддерживают друг друга.</p></div>
+      <div class="card"><div class="n">07</div><h3>Встреча со мной в Zoom</h3><p>Раз в месяц живая тематическая встреча. Это время, когда вы можете спросить меня лично.</p></div>
     </div>
     <div class="mid-cta"><a class="btn js-cta" data-goal="cta_inside" href="https://t.me/ToniaJensenStyle_Bot?start=site">Вступить в клуб</a><div class="btn-note js-window-note">&nbsp;</div></div>
   </div>
 </section>
 
-<!-- 6б. Клуб изнутри: скриншоты постов из канала клуба (20.11.2026) -->
+<!-- 6. Клуб изнутри: скриншоты постов из канала клуба (20.11.2026) -->
 <section class="inside-look">
   <div class="wrap">
-    <div class="idx" data-n="07"><span class="label">Клуб изнутри</span></div>
+    <div class="idx" data-n="05"><span class="label">Клуб изнутри</span></div>
     <h2>Так выглядит клуб в вашем телефоне</h2>
     <p class="lead">Настоящие посты из канала клуба: открываете Telegram, и всё уже собрано.</p>
     <div class="phones">
@@ -439,56 +513,17 @@
   </div>
 </section>
 
-<!-- 7. Тема ближайшего месяца -->
-<section class="theme">
-  <div class="wrap theme-grid">
-    <div class="theme-photos">
-      <div class="theme-img"><img class="pic" src="img/theme.jpg" alt="Тоня Дженсен с сестрой в праздничных образах: паетки и блеск" loading="lazy"></div>
-      <figure class="look look-c"><img src="img/evening.jpg" alt="Вечерний образ Тони: чёрное платье и заколки со стразами" loading="lazy"></figure>
-    </div>
-    <div>
-      <div class="idx" data-n="08"><span class="label js-theme-month">Тема ближайшего месяца</span></div>
-      <h2>Чем займёмся в&nbsp;декабре</h2>
-      <h3 class="theme-name">«Праздники из своего шкафа»</h3>
-      <p>Соберём нарядные образы из того, что уже висит в шкафу. Иногда одна деталь превращает обычную базу в праздник.</p>
-      <ul>
-        <li>Блеск без перебора</li>
-        <li>Модная зима: что носить в холода</li>
-        <li>Капсула из 10 вещей на 10 дней каникул</li>
-        <li>Образы на корпоратив, семейный ужин и Новый год</li>
-      </ul>
-      <a class="btn js-cta" data-goal="cta_theme" href="https://t.me/ToniaJensenStyle_Bot?start=site">Вступить в клуб</a>
-      <div class="btn-note js-window-note">&nbsp;</div>
-    </div>
-  </div>
-</section>
-
-<!-- 8. Отзывы. ВАЖНО: публиковать только после разрешения авторов -->
-<section id="reviews">
-  <div class="wrap">
-    <div class="idx" data-n="09"><span class="label">Отзывы</span></div>
-    <h2>Что говорят участницы</h2>
-    <p class="lead">Слова участниц из чата клуба.</p>
-    <div class="reviews-grid">
-      <div class="review"><p>«Благодаря вашим рекомендациям я не покупаю лишнее. На кого-то нападает жор, а на меня желание прикупить вещи, и часто покупка выходит неудачной»</p><div class="who">Татьяна</div></div>
-      <div class="review"><p>«Раньше покупала только за границей, в бутиках, а после 50 пересмотрела подход. Здесь подсказывают, чтобы я не набрала барахла, а то себя со стороны не вижу»</p><div class="who">Татьяна, 50+</div></div>
-      <div class="review"><p>«Спасибо за вашу регулярную рубрику, она реально помогает применять советы на практике и выглядеть по-настоящему стильно»</p><div class="who">Адель</div></div>
-      <div class="review"><p>«В последнее время мир моды меня захватил, я даже начала всерьёз этим увлекаться. Рада, что у меня получается всё чаще»</p><div class="who">Адель</div></div>
-    </div>
-  </div>
-</section>
-
-<!-- Бонусы при вступлении -->
+<!-- 7. Бонусы при вступлении -->
 <section class="bonus" id="bonus">
   <div class="wrap">
-    <div class="idx" data-n="10"><span class="label">Бонусы</span></div>
+    <div class="idx" data-n="06"><span class="label">Бонусы</span></div>
     <h2>Сразу при вступлении вы получаете</h2>
-    <p class="lead">Не только материалы текущего месяца. Всё это открывается в первый же день.</p>
+    <p class="lead">Кроме материалов текущего месяца. Всё это открывается в первый же день.</p>
     <div class="bonus-grid">
       <div class="bonus-card bonus-main">
         <span class="tag">Эксклюзив клуба</span>
         <h3>Капсула каждый месяц</h3>
-        <p>Готовая капсула на месяц: вещи, которые сочетаются между собой, и образы из них со ссылками на магазины. Такое редко встретишь в закрытых клубах. Мы собираем капсулу заново каждый месяц, под сезон и тренды.</p>
+        <p>Готовая капсула на месяц: вещи, которые сочетаются между собой, и образы из них со ссылками на магазины. Мы собираем капсулу заново каждый месяц, под сезон и тренды.</p>
         <img src="img/capsule.jpg" alt="Пример капсулы из клуба" loading="lazy">
       </div>
       <div class="bonus-card">
@@ -507,14 +542,113 @@
   </div>
 </section>
 
-<!-- 9. Цена -->
+<!-- 8. Тема ближайшего месяца -->
+<section class="theme">
+  <div class="wrap theme-grid">
+    <div class="theme-photos">
+      <div class="theme-img"><img class="pic" src="img/theme.jpg" alt="Тоня Дженсен с сестрой в праздничных образах: паетки и блеск" loading="lazy"></div>
+      <figure class="look look-c"><img src="img/evening.jpg" alt="Вечерний образ Тони: чёрное платье и заколки со стразами" loading="lazy"></figure>
+    </div>
+    <div>
+      <div class="idx" data-n="07"><span class="label js-theme-month">Тема ближайшего месяца</span></div>
+      <h2>Чем займёмся в&nbsp;декабре</h2>
+      <h3 class="theme-name">«Праздники из своего шкафа»</h3>
+      <p>Соберём нарядные образы из того, что уже висит в шкафу. Иногда одна деталь превращает обычную базу в праздник.</p>
+      <ul>
+        <li>Блеск без перебора</li>
+        <li>Модная зима: что носить в холода</li>
+        <li>Капсула из 10 вещей на 10 дней каникул</li>
+        <li>Образы на корпоратив, семейный ужин и Новый год</li>
+      </ul>
+      <a class="btn js-cta" data-goal="cta_theme" href="https://t.me/ToniaJensenStyle_Bot?start=site">Вступить в клуб</a>
+      <div class="btn-note js-window-note">&nbsp;</div>
+    </div>
+  </div>
+</section>
+
+<!-- 9. Автор -->
+<section>
+  <div class="wrap author-grid">
+    <div class="author-img"><img class="pic" src="img/author.jpg" alt="Тоня Дженсен, стилист, в белой рубашке" width="1200" height="1500" loading="lazy"></div>
+    <div>
+      <div class="idx" data-n="08"><span class="label">Автор клуба</span></div>
+      <h2>Меня зовут Тоня, я&nbsp;стилист больше 10&nbsp;лет</h2>
+      <p>Мой канал Blogonheels смотрят 450 тысяч человек, почти все они женщины, и многие со мной уже не первый год. Я разбираю тренды так, чтобы их можно было носить в обычной жизни: на работу, в город, в поездку, со своей фигурой.</p>
+      <p>Я живу на Кипре и свободно езжу по Европе и по всему миру. В клубе женщины из России, Европы, ОАЭ и других стран, поэтому ссылки мы подбираем для всех.</p>
+      <p>На ваши вопросы отвечаем я и стилист клуба Женя: она ведёт рубрику «Вопрос — ответ» и разбирает ваши образы.</p>
+      <!-- ВИДЕО 30–40 секунд: заменить .ph на <video controls playsinline preload="none" poster="img/author.jpg" src="img/tonia.mp4"> -->
+      <div class="facts">
+        <div class="fact"><b>450k</b><span>на YouTube</span></div>
+        <div class="fact"><b>10+</b><span>лет в профессии</span></div>
+        <div class="fact"><b>Кипр</b><span>живу и работаю</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 10. Отзывы. ВАЖНО: публиковать только после разрешения авторов. TODO: скрины из чата и одна история «до и после» -->
+<section id="reviews" class="why">
+  <div class="wrap">
+    <div class="idx" data-n="09"><span class="label">Отзывы</span></div>
+    <h2>Что говорят участницы</h2>
+    <p class="lead">Слова участниц из чата клуба.</p>
+    <div class="reviews-grid">
+      <div class="review"><p>«Благодаря вашим рекомендациям я не покупаю лишнее. На кого-то нападает жор, а на меня желание прикупить вещи, и часто покупка выходит неудачной»</p><div class="who">Татьяна</div></div>
+      <div class="review"><p>«Раньше покупала только за границей, в бутиках, а после 50 пересмотрела подход. Здесь подсказывают, чтобы я не набрала барахла, а то себя со стороны не вижу»</p><div class="who">Татьяна, 50+</div></div>
+      <div class="review"><p>«Спасибо за вашу регулярную рубрику, она реально помогает применять советы на практике и выглядеть по-настоящему стильно»</p><div class="who">Адель</div></div>
+      <div class="review"><p>«Я не могла понять, что не так, а вы как раз это и объяснили. Как всегда, на&nbsp;100%»</p><div class="who">Татьяна</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- 11. Полоса «хороша» -->
+<section class="pretty">
+  <div class="wrap">
+    <h2>Чтобы смотреть в&nbsp;зеркало и&nbsp;думать: хороша</h2>
+    <p>Вы выходите из дома в вещах, которые давно висели в шкафу, и чувствуете себя современной и красивой. <b>В свои 40, 50 и 60.</b></p>
+  </div>
+</section>
+
+<!-- 12. Личная работа. TODO от Тони: длительность встреч и консультации, часы ответов в чате, куда ведёт «Оставить заявку» -->
+<section id="personal">
+  <div class="wrap">
+    <div class="idx" data-n="10"><span class="label">Личная работа</span></div>
+    <h2>Когда хочется, чтобы я&nbsp;посмотрела только на&nbsp;вас</h2>
+    <p class="lead">Иногда нужен один внимательный взгляд на весь гардероб сразу. Тогда я беру вас в личную работу и прохожу все пять шагов метода на ваших вещах, вашей фигуре и вашей обычной неделе.</p>
+    <div class="personal-grid">
+      <div class="offer-card">
+        <div class="label">Личная работа с Тоней</div>
+        <h3>Ваш гардероб под моим взглядом</h3>
+        <ul>
+          <li>Три встречи со мной онлайн</li>
+          <li>Разбор вашего гардероба</li>
+          <li>Личный чат в Telegram: фото из примерочной или образ перед выходом</li>
+          <li>Ответы на все ваши вопросы о стиле</li>
+        </ul>
+        <div class="sum">1 000 €</div>
+        <div class="seats">Беру трёх женщин в месяц. Если места заняты, ваша заявка встанет в очередь на следующий месяц.</div>
+        <a class="btn" data-goal="cta_personal" href="https://t.me/ToniaJensenStyle_Bot?start=personal">Оставить заявку</a>
+      </div>
+      <div>
+        <p class="onsite">Личную работу можно провести и вживую: я приеду к вам. Условия выезда обсуждаем лично.</p>
+        <div class="consults">
+          <div class="consult"><h3>Разовая консультация</h3><p>Когда нужен ответ на один большой вопрос. Встречаемся в Zoom.</p><div class="sum">25 000 ₽<span>или 250 €</span></div></div>
+          <div class="consult"><h3>Для участниц клуба</h3><p>Та же консультация по специальной цене.</p><div class="sum">10 000 ₽<span>или 100 €</span></div></div>
+        </div>
+      </div>
+    </div>
+    <p class="to-club">А если хочется идти по методу без спешки и рядом с другими женщинами, для этого есть клуб.</p>
+  </div>
+</section>
+
+<!-- 13. Цена -->
 <section class="price" id="price">
   <div class="wrap">
-    <div class="idx" data-n="11"><span class="label">Тарифы</span></div>
-    <h2>Меньше 55&nbsp;₽ в день</h2>
-    <p class="lead">Месяц в клубе стоит меньше, чем одна вещь, которая месяц висит с биркой.</p>
+    <div class="idx" data-n="11"><span class="label">Тарифы клуба</span></div>
+    <h2>Тот же метод от&nbsp;1&nbsp;600&nbsp;₽ в&nbsp;месяц</h2>
+    <p class="lead">Личная работа со мной стоит 1 000 €. За эти деньги в клубе можно быть больше пяти лет. А месяц в клубе стоит меньше, чем одна вещь, которая висит с биркой.</p>
     <div class="tariffs">
-      <div class="tariff"><div class="tag">&nbsp;</div><h3>1 месяц</h3><div class="sum">1 600 ₽</div><div class="day">около 53 ₽ в день</div><div class="alt">или $18 / €16</div><p>Чтобы попробовать клуб: темы месяца, капсула и все бонусы.</p></div>
+      <div class="tariff"><div class="tag">&nbsp;</div><h3>1 месяц</h3><div class="sum">1 600 ₽</div><div class="day">около 53 ₽ в день</div><div class="alt">или $18 / €16</div><p>Чтобы попробовать клуб: темы месяца, капсула, встреча в Zoom и все бонусы.</p></div>
       <div class="tariff best"><div class="tag">Выбор участниц</div><h3>3 месяца</h3><div class="sum">4 320 ₽</div><div class="day">48 ₽ в день · скидка 10%</div><div class="alt">или $48 / €44</div><p>Целый сезон: успеете попробовать советы в жизни и собрать гардероб на сезон.</p></div>
       <div class="tariff"><div class="tag">Месяц в подарок</div><h3>6 месяцев</h3><div class="sum">8 000 ₽</div><div class="day">около 44 ₽ в день</div><div class="alt">или $88 / €80</div><p>Полгода в клубе по цене пяти месяцев.</p></div>
     </div>
@@ -527,7 +661,7 @@
   </div>
 </section>
 
-<!-- 10. Вопросы -->
+<!-- 14. Вопросы -->
 <section id="faq">
   <div class="wrap faq-grid">
     <div>
@@ -536,10 +670,10 @@
     </div>
     <div>
       <details><summary>Почему набор только несколько дней в месяц?</summary><p>Темы месяца мы проходим все вместе. Если зайти в середине, половина разборов уже позади. Поэтому набор открыт с 28-го по 3-е число. В остальные дни можно записаться в лист ожидания, и бот напишет вам, когда откроется набор.</p></details>
-      <details><summary>Подойдёт ли клуб в моём возрасте и с моей фигурой?</summary><p>Клуб создан для женщин, которые хотят выглядеть современно после 45. В разборах участницы присылают свои образы, поэтому советы даются с учётом роста, фигуры и образа жизни каждой.</p></details>
+      <details><summary>Подойдёт ли клуб в моём возрасте и с моей фигурой?</summary><p>Клуб для женщин от 39 лет, которые хотят выглядеть современно. В разборах участницы присылают свои образы, поэтому советы даются с учётом роста, фигуры и образа жизни каждой.</p></details>
+      <details><summary>Чем клуб отличается от личной работы?</summary><p>В клубе вы идёте по методу вместе с другими участницами: темы месяца, капсула, разборы каждую неделю и встреча со мной в Zoom раз в месяц. В личной работе я смотрю только на ваш гардероб: три встречи, личный чат и ответы на все ваши вопросы.</p></details>
       <details><summary>Я живу не в России. Будут ли ссылки для меня?</summary><p>Да. В подборках есть ссылки и на российские, и на зарубежные магазины в разных ценах. В клубе женщины из России, Европы, ОАЭ и других стран.</p></details>
       <details><summary>Сколько времени это занимает?</summary><p>Материалы приходят в Telegram и остаются в клубе. Читаете и смотрите, когда удобно, а вопрос стилисту можно задать в день рубрики «Вопрос — ответ».</p></details>
-      <details><summary>Мне хватает ваших бесплатных видео. Зачем клуб?</summary><p>Видео рассказывают, что носят в этом сезоне. Клуб отвечает на ваш вопрос: что из этого подойдёт именно вам, с чем носить вещи, которые у вас уже есть, и где купить недостающее.</p></details>
       <details><summary>Можно ли выйти в любой момент?</summary><p>Да. Оплата разовая, без автосписаний. Когда оплаченный срок заканчивается, доступ закрывается. Продлить можно в боте клуба в любой момент.</p></details>
     </div>
   </div>
