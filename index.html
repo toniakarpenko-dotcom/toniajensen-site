@@ -773,5 +773,19 @@
   window.addEventListener("scroll",onScroll,{passive:true}); onScroll();
 })();
 </script>
+<script>
+/* Источник визита: ?utm_source=youtube (или другой) передаём боту вместо метки site */
+(function(){
+  try {
+    var src = new URLSearchParams(location.search).get('utm_source');
+    if (src) { src = src.toLowerCase().replace(/[^a-z0-9_]/g,'').slice(0,40); try { sessionStorage.setItem('tj_src', src); } catch(e){} }
+    else { try { src = sessionStorage.getItem('tj_src'); } catch(e){} }
+    if (!src) return;
+    document.querySelectorAll('a[href*="t.me/ToniaJensenStyle_Bot?start=site"]').forEach(function(a){
+      a.href = a.href.replace('start=site', 'start=' + src);
+    });
+  } catch(e){}
+})();
+</script>
 </body>
 </html>
