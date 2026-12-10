@@ -339,18 +339,21 @@ document.addEventListener('click', function(e){
   .gold em{color:var(--wine);font-style:normal}
 
   /* 30.11: метод в деле */
-  .cases-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:44px}
-  .case{background:var(--paper);display:flex;flex-direction:column}
-  .case .shot{aspect-ratio:4/5;overflow:hidden}
-  .case .shot img{width:100%;height:100%;object-fit:cover}
-  .case .shot.ph{height:auto}
-  .case .shot{background:var(--sand)}
-  .case .shot.duo{display:grid;grid-template-columns:1fr 1fr;gap:2px}
-  .case .shot.duo img{object-position:50% 30%}
-  .case .body{padding:24px 24px 26px;display:flex;flex-direction:column;gap:12px}
-  .case .ask{font:400 21px/1.3 var(--serif)}
-  .case .ans{font:400 italic 21px/1.35 "Cormorant Garamond",Georgia,serif;color:var(--wine)}
-  .case p{font-size:15px;color:var(--muted);margin:0}
+  .cases-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:44px;align-items:start}
+  .chat{min-width:0;background:var(--sand);border-radius:22px;padding:18px 14px;display:flex;flex-direction:column;gap:12px}
+  .chat .msg{border-radius:18px;padding:12px 14px 14px;font-size:15px;line-height:1.5;max-width:94%}
+  .chat .msg p{margin:0 0 .6em}
+  .chat .msg p:last-child{margin-bottom:0}
+  .chat .who{font:400 11px/1.3 var(--label);letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:8px}
+  .chat .q{background:var(--paper);align-self:flex-start;border-bottom-left-radius:6px}
+  .chat .pics{border-radius:12px;overflow:hidden;margin-bottom:10px;aspect-ratio:4/5;background:var(--ivory)}
+  .chat .pics img{width:100%;height:100%;object-fit:cover}
+  .chat .pics.duo{display:grid;grid-template-columns:1fr 1fr;gap:2px}
+  .chat .pics.duo img{object-position:50% 30%}
+  .chat .a{background:var(--wine-soft);align-self:flex-end;border-bottom-right-radius:6px}
+  .chat .a .who{color:var(--wine)}
+  .chat .a .txt{max-height:300px;overflow:hidden;-webkit-mask-image:linear-gradient(#000 70%,transparent);mask-image:linear-gradient(#000 70%,transparent)}
+  .chat .more{margin-top:8px;font-size:13px;color:var(--wine);font-style:italic}
   .small{font-size:14px;color:var(--muted);margin-top:26px}
 
   /* 30.11: видео в блоке автора */
@@ -493,24 +496,63 @@ document.addEventListener('click', function(e){
   </div>
 </section>
 
-<!-- 4. Метод в деле. Фото от Жени 30.11, лица обрезаны -->
+<!-- 4. Метод в деле: вопрос-ответ в виде переписки из чата клуба (10.12, по правке Жени от 01.12: «скринами, видно, что ответы полные») -->
 <section id="cases">
   <div class="wrap">
     <div class="idx" data-n="03"><span class="label">Метод в деле</span></div>
     <h2>Три вопроса участниц и&nbsp;что им ответили</h2>
-    <p class="lead">Настоящие разборы из чата клуба.</p>
+    <p class="lead">Настоящие разборы из чата клуба. Ответы длинные, здесь только их начало.</p>
     <div class="cases-grid">
-      <article class="case">
-        <div class="shot"><img src="img/case-boots.jpg" alt="Ботфорты на шпильке, которые участница прислала на разбор" loading="lazy"></div>
-        <div class="body"><div class="ask">«Можно ли мне ботфорты?»</div><div class="ans">«Конечно, можно! И возраст здесь совершенно ни при чём»</div><p>Дальше три сочетания с её собственным длинным чёрным жакетом.</p></div>
+      <article class="chat">
+        <div class="msg q">
+          <div class="who">Участница клуба</div>
+          <div class="pics"><img src="img/case-boots.jpg" alt="Ботфорты на шпильке, которые участница прислала на разбор" loading="lazy"></div>
+          <p>Нашла сапоги, которые налезли на мою голень. Можно такое носить мне, женщине за&nbsp;50? И&nbsp;с&nbsp;чем? Эти ботфорты подойдут к&nbsp;чёрному длинному жакету?</p>
+        </div>
+        <div class="msg a">
+          <div class="who">Стилист клуба</div>
+          <div class="txt">
+            <p>Конечно, можно! ❤️ И&nbsp;возраст здесь совершенно ни&nbsp;при чём. Более того, ботфорты всегда универсальная, удобная и&nbsp;модная обувь, и&nbsp;носим их не&nbsp;только с&nbsp;мини, но&nbsp;и&nbsp;с&nbsp;длинными юбками, платьями и&nbsp;объёмной верхней одеждой.</p>
+            <p>С&nbsp;вашим длинным чёрным жакетом да, вполне! Причём мне нравится идея использовать его именно как верхний слой, оставляя расстёгнутым. Я&nbsp;бы предложила несколько сочетаний.</p>
+            <p>Первый вариант: мини и&nbsp;длинный верх. Например, графитовое трикотажное платье чуть выше колена, ваши ботфорты, плотные чёрные колготки и&nbsp;длинный чёрный верхний слой. Получится красивое сочетание длин, а&nbsp;чёрные колготки объединят обувь и&nbsp;ноги в&nbsp;одну линию.</p>
+            <p>Второй: юбка миди. Мне особенно нравится идея прямой шерстяной юбки с&nbsp;разрезом или асимметричным подолом, которая частично перекрывает голенище сапог.</p>
+          </div>
+          <div class="more">Ответ продолжается: ещё два образа и&nbsp;как не&nbsp;сделать его слишком нарядным</div>
+        </div>
       </article>
-      <article class="case">
-        <div class="shot duo"><img src="img/case-red.jpg" alt="Красная юбка А-силуэта на шпильках" loading="lazy"><img src="img/case-black.jpg" alt="Чёрная юбка А-силуэта с белой блузкой" loading="lazy"></div>
-        <div class="body"><div class="ask">Две юбки на тонком каблуке</div><div class="ans">«Всё гармонично, но просто можно помоднее»</div><p>Вместо каблука балетки, а сверху серый объёмный джемпер или бомбер.</p></div>
+      <article class="chat">
+        <div class="msg q">
+          <div class="who">Участница клуба</div>
+          <div class="pics duo"><img src="img/case-red.jpg" alt="Красная юбка А-силуэта на шпильках" loading="lazy"><img src="img/case-black.jpg" alt="Чёрная юбка А-силуэта с белой блузкой" loading="lazy"></div>
+          <p>Имею такие юбки, может, и&nbsp;не&nbsp;очень актуальные, но&nbsp;точно не&nbsp;готова с&nbsp;ними расставаться. Какой верх к&nbsp;ним подобрать? И&nbsp;обувь, наверное, тоже надо другую? А&nbsp;то я&nbsp;по-старинке, в&nbsp;классике, на&nbsp;шпильках 😁</p>
+        </div>
+        <div class="msg a">
+          <div class="who">Стилист клуба</div>
+          <div class="txt">
+            <p>У&nbsp;обеих красивый А-силуэт, выраженная талия и&nbsp;достаточно универсальная длина. Такие юбки вполне можно вписать в&nbsp;современный гардероб. Вопрос скорее в&nbsp;стилизации.</p>
+            <p>Сейчас оба комплекта получились довольно классическими: аккуратно заправленный верх, подчёркнутая талия, туфли на&nbsp;шпильке. Всё гармонично, но&nbsp;просто можно помоднее. Красный образ можно сделать современнее, заменив шпильку на&nbsp;балетки.</p>
+            <p><b>1. Красная юбка.</b> Представьте её с&nbsp;объёмным серым джемпером, немного небрежно заправленным спереди, и&nbsp;шоколадными сапогами. Или с&nbsp;голубой рубашкой мужского кроя, короткой кожаной курткой и&nbsp;лоферами.</p>
+            <p>Ещё мне нравится идея надеть её с&nbsp;бомбером и&nbsp;простой молочной футболкой. Получится интересное сочетание женственной юбки со&nbsp;спортивным верхом.</p>
+          </div>
+          <div class="more">Ответ продолжается: обувь и&nbsp;три образа с&nbsp;чёрной юбкой</div>
+        </div>
       </article>
-      <article class="case">
-        <div class="shot"><img src="img/case-suit.jpg" alt="Розовый брючный костюм с рубашкой" loading="lazy" style="object-position:50% 20%"></div>
-        <div class="body"><div class="ask">«Как будто чего-то не хватает»</div><div class="ans">«Я бы ничего не меняла в самом костюме»</div><p>Выправить воротник на пиджак и добавить акцент у лица.</p></div>
+      <article class="chat">
+        <div class="msg q">
+          <div class="who">Участница клуба</div>
+          <div class="pics"><img src="img/case-suit.jpg" alt="Розовый брючный костюм с рубашкой" loading="lazy" style="object-position:50% 20%"></div>
+          <p>Актуальный ли такой костюм с&nbsp;рубашкой? Покупала именно костюмом, чтобы вытянуть рост. Есть ощущение, как будто чего-то не&nbsp;хватает. Что можно добавить или заменить?</p>
+        </div>
+        <div class="msg a">
+          <div class="who">Стилист клуба</div>
+          <div class="txt">
+            <p>Костюм отличный и&nbsp;сидит хорошо. Сам по&nbsp;себе выглядит актуально, особенно за&nbsp;счёт прямых брюк полной длины и&nbsp;монохромного решения. Это действительно помогает визуально вытянуть силуэт.</p>
+            <p>Можно вместо рубашки использовать блузу, например, со&nbsp;встроенным шарфиком или бантом. Для расслабленных образов можно надеть пиджак нараспашку на&nbsp;футболку или майку.</p>
+            <p>Если планируете носить костюм с&nbsp;рубашкой, я&nbsp;бы расстегнула верхние пуговицы ещё больше и&nbsp;выправила воротник на&nbsp;пиджак. Так образ будет выглядеть легче.</p>
+            <p>Добавьте украшения. Сейчас очень не&nbsp;хватает акцента в&nbsp;портретной зоне: крупные серьги, несколько цепочек разной длины или кулон, кольца.</p>
+          </div>
+          <div class="more">Ответ продолжается: обувь и&nbsp;цвета, с&nbsp;которыми костюм заиграет</div>
+        </div>
       </article>
     </div>
     <p class="small">Внутри клуба такие разборы выходят каждую неделю.</p>
