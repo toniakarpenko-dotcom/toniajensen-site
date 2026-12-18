@@ -813,6 +813,9 @@ document.addEventListener('click', function(e){
   var now=new Date(Date.now()+3*3600*1000); // московское время
   var m=now.getUTCMonth(), d=now.getUTCDate();
   var isOpen = d>=OPEN_DAY || d<=CLOSE_DAY;
+  /* Разовое открытие на сутки (видео 18.12.2026): до 23:59 МСК 19 декабря, дальше само по календарю. */
+  var flash = !isOpen && Date.now()>=Date.UTC(2026,11,18,18,0) && Date.now()<Date.UTC(2026,11,19,21,0);
+  if(flash) isOpen=true;
   var clubMonth = d<=CLOSE_DAY ? m : (m+1)%12;
   var label, short, note, title, text;
   if(isOpen){
@@ -820,6 +823,11 @@ document.addEventListener('click', function(e){
     note="Набор на "+nom[clubMonth]+" открыт до "+CLOSE_DAY+" "+gen[clubMonth]+" включительно";
     title="Набор на "+nom[clubMonth]+" открыт";
     text="Весь месяц проходим вместе. Нажмите кнопку, и бот клуба покажет тарифы.";
+    if(flash){
+      note="Вход открыт на сутки: до 19 декабря, 23:59 по Москве";
+      title="Вход в клуб открыт на сутки";
+      text="Вход открыт до 19 декабря, 23:59 по Москве. Нажмите кнопку, и бот клуба покажет тарифы.";
+    }
   } else {
     label="Напомнить о наборе"; short="Напомнить";
     note="Набор на "+nom[clubMonth]+" откроется "+OPEN_DAY+" "+gen[m]+". Бот напомнит вам в первый же день";
