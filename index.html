@@ -817,6 +817,8 @@ document.addEventListener('click', function(e){
   var nom=["январь","февраль","март","апрель","май","июнь","июль","август","сентябрь","октябрь","ноябрь","декабрь"];
   var now=new Date(Date.now()+3*3600*1000); // московское время
   var m=now.getUTCMonth(), d=now.getUTCDate();
+  /* Декабрь 2026: набор на январь открывается 26-го (Женя, 25.12). */
+  if(now.getUTCFullYear()===2026 && m===11) OPEN_DAY=26;
   var isOpen = d>=OPEN_DAY || d<=CLOSE_DAY;
   /* Разовое открытие на сутки (видео 18.12.2026): до 23:59 МСК 19 декабря, дальше само по календарю. */
   var flash = !isOpen && Date.now()>=Date.UTC(2026,11,18,18,0) && Date.now()<Date.UTC(2026,11,19,21,0);
